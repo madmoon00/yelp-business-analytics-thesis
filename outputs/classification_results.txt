@@ -1,0 +1,17 @@
+CLASSIFICATION RESULTS
+
+Accuracy: 0.6549685722837474
+
+Confusion Matrix:
+[[4839 2290]
+ [2321 3914]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.68      0.68      0.68      7129
+           1       0.63      0.63      0.63      6235
+
+    accuracy                           0.65     13364
+   macro avg       0.65      0.65      0.65     13364
+weighted avg       0.65      0.65      0.65     13364

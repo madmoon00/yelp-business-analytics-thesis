@@ -1,0 +1,77 @@
+
+======================================================================
+FILE: yelp_academic_dataset_business.json
+======================================================================
+Αναγνώστηκαν 5000 γραμμές για sample/summary.
+
+Πεδία που βρέθηκαν:
+  - business_id: εμφανίστηκε σε 5000/5000 sampled rows
+  - name: εμφανίστηκε σε 5000/5000 sampled rows
+  - address: εμφανίστηκε σε 5000/5000 sampled rows
+  - city: εμφανίστηκε σε 5000/5000 sampled rows
+  - state: εμφανίστηκε σε 5000/5000 sampled rows
+  - postal_code: εμφανίστηκε σε 5000/5000 sampled rows
+  - latitude: εμφανίστηκε σε 5000/5000 sampled rows
+  - longitude: εμφανίστηκε σε 5000/5000 sampled rows
+  - stars: εμφανίστηκε σε 5000/5000 sampled rows
+  - review_count: εμφανίστηκε σε 5000/5000 sampled rows
+  - is_open: εμφανίστηκε σε 5000/5000 sampled rows
+  - attributes: εμφανίστηκε σε 5000/5000 sampled rows
+  - categories: εμφανίστηκε σε 5000/5000 sampled rows
+  - hours: εμφανίστηκε σε 5000/5000 sampled rows
+
+Πιθανά missing/empty πεδία:
+  - hours: 782
+  - attributes: 441
+  - address: 179
+  - categories: 5
+  - postal_code: 3
+
+Τύποι δεδομένων ανά πεδίο:
+  - address: str=5000
+  - attributes: dict=4559, None=441
+  - business_id: str=5000
+  - categories: str=4995, None=5
+  - city: str=5000
+  - hours: None=782, dict=4218
+  - is_open: int=5000
+  - latitude: float=5000
+  - longitude: float=5000
+  - name: str=5000
+  - postal_code: str=5000
+  - review_count: int=5000
+  - stars: float=5000
+  - state: str=5000
+
+Αποθηκεύτηκε sample αρχείο: yelp_academic_dataset_business_sample.jsonl
+
+======================================================================
+FILE: yelp_academic_dataset_review.json
+======================================================================
+Αναγνώστηκαν 5000 γραμμές για sample/summary.
+
+Πεδία που βρέθηκαν:
+  - review_id: εμφανίστηκε σε 5000/5000 sampled rows
+  - user_id: εμφανίστηκε σε 5000/5000 sampled rows
+  - business_id: εμφανίστηκε σε 5000/5000 sampled rows
+  - stars: εμφανίστηκε σε 5000/5000 sampled rows
+  - useful: εμφανίστηκε σε 5000/5000 sampled rows
+  - funny: εμφανίστηκε σε 5000/5000 sampled rows
+  - cool: εμφανίστηκε σε 5000/5000 sampled rows
+  - text: εμφανίστηκε σε 5000/5000 sampled rows
+  - date: εμφανίστηκε σε 5000/5000 sampled rows
+
+Πιθανά missing/empty πεδία:
+
+Τύποι δεδομένων ανά πεδίο:
+  - business_id: str=5000
+  - cool: int=5000
+  - date: str=5000
+  - funny: int=5000
+  - review_id: str=5000
+  - stars: float=5000
+  - text: str=5000
+  - useful: int=5000
+  - user_id: str=5000
+
+Αποθηκεύτηκε sample αρχείο: yelp_academic_dataset_review_sample.jsonl

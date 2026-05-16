@@ -1,0 +1,6 @@
+ΣΥΓΚΡΙΣΗ ΜΟΝΤΕΛΩΝ ΤΑΞΙΝΟΜΗΣΗΣ
+
+                                  Accuracy  Precision  Recall  F1-Score  AUC-ROC
+Logistic Regression (Baseline)      0.6550     0.6309  0.6277    0.6293   0.7222
+Logistic Regression (Βελτιωμένη)    0.6577     0.6354  0.6247    0.6300   0.7208
+Random Forest                       0.6985     0.6762  0.6789    0.6776   0.7733

@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+raw_data/
+exploration_notes/*
+!exploration_notes/schema_summary.txt

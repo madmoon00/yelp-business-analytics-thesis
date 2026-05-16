@@ -1,0 +1,134 @@
+NUMERIC SUMMARY
+              stars  review_count       is_open  category_count
+count  66819.000000  66819.000000  66819.000000    66819.000000
+mean       3.550644     75.501908      0.690432        4.578174
+std        0.851272    171.274812      0.462319        2.331111
+min        1.000000      5.000000      0.000000        1.000000
+25%        3.000000     11.000000      0.000000        3.000000
+50%        3.500000     27.000000      1.000000        4.000000
+75%        4.000000     74.000000      1.000000        6.000000
+max        5.000000   7568.000000      1.000000       36.000000
+
+HIGH RATING DISTRIBUTION
+high_rating
+0    35643
+1    31176
+
+IS_OPEN DISTRIBUTION
+is_open
+1    46134
+0    20685
+
+WIFI DISTRIBUTION
+WiFi
+unknown    24016
+free       23911
+no         18599
+paid         293
+
+ALCOHOL DISTRIBUTION
+Alcohol
+unknown          24226
+none             20764
+full_bar         15653
+beer_and_wine     6176
+
+TOP 15 CITIES
+city
+Philadelphia     7353
+Tampa            3805
+Indianapolis     3598
+Nashville        3199
+Tucson           3189
+New Orleans      3089
+Edmonton         2752
+Saint Louis      2258
+Reno             1861
+Boise            1134
+Santa Barbara    1118
+Clearwater        866
+Wilmington        748
+Metairie          687
+St. Louis         658
+
+TOP 15 STATES
+state
+PA    15830
+FL    11266
+TN     5469
+MO     5286
+IN     5273
+LA     4856
+NJ     4173
+AZ     3455
+AB     3057
+NV     2400
+ID     1747
+CA     1645
+IL     1197
+DE     1160
+NC        1
+
+TOP 15 CATEGORY FLAGS
+cat_bars                    14329
+cat_sandwiches               8366
+cat_american_traditional     8139
+cat_pizza                    7093
+cat_coffee_and_tea           6704
+cat_fast_food                6472
+cat_breakfast_and_brunch     6239
+cat_american_new             6097
+cat_burgers                  5636
+cat_mexican                  4614
+cat_italian                  4573
+cat_seafood                  3698
+cat_desserts                 3186
+cat_chinese                  3179
+
+TOP 15 STATES BY AVERAGE STARS
+state
+CA    3.812158
+ID    3.647682
+LA    3.629736
+NV    3.605000
+FL    3.600346
+IN    3.536981
+PA    3.532817
+AB    3.530586
+TN    3.511519
+MO    3.500095
+NJ    3.494728
+AZ    3.492041
+DE    3.440948
+IL    3.371345
+
+TOP 15 STATES BY AVERAGE REVIEW COUNT
+state
+CA    144.114894
+LA    124.823311
+NV    109.037083
+TN     84.912781
+AZ     81.217945
+FL     74.310581
+PA     73.462792
+MO     71.191827
+IN     68.865352
+ID     61.901546
+DE     43.767241
+NJ     43.590462
+IL     32.179616
+AB     24.899248
+
+AVERAGE STARS BY WIFI
+WiFi
+free       3.612668
+no         3.556992
+unknown    3.485135
+paid       3.455631
+
+AVERAGE STARS BY ALCOHOL
+Alcohol
+beer_and_wine    3.814767
+full_bar         3.546956
+unknown          3.537666
+none             3.490007

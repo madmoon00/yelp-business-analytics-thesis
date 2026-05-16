@@ -1,0 +1,38 @@
+CLUSTERING RESULTS
+
+K values tested:
+[2, 3, 4, 5, 6, 7, 8]
+
+Inertias:
+[1679950.9712338161, 1591701.548889999, 1536768.1101341667, 1454058.9635439785, 1404869.0363065703, 1345426.2397816475, 1304968.2736805994]
+
+Silhouette scores:
+[0.11288832764214125, 0.11178545052295294, 0.10571430578712158, 0.1360688467797706, 0.1144599615460445, 0.12578430564987858, 0.12258241781499314]
+
+Best k: 5
+
+Cluster distribution:
+Cluster
+0     3169
+1     4463
+2    37822
+3     6010
+4    15355
+
+Cluster profiles:
+         stars  review_count  log_review_count  is_open  category_count  RestaurantsDelivery  RestaurantsTakeOut  RestaurantsReservations  OutdoorSeating  HasTV  GoodForKids  BikeParking  BusinessAcceptsCreditCards  RestaurantsPriceRange2
+Cluster                                                                                                                                                                                                                                       
+0        3.391        64.608             3.526    0.725           3.482                0.704               0.990                    0.356           0.125  0.756        0.927        0.662                       0.950                   1.495
+1        3.506        89.837             3.825    0.647           4.648                0.698               0.972                    0.504           0.477  0.765        0.853        0.733                       0.977                   1.775
+2        3.672        45.232             3.176    0.692           4.003                0.638               0.915                    0.185           0.414  0.770        0.943        0.753                       0.955                   1.542
+3        2.614        31.477             3.044    0.853           4.607                0.843               0.920                    0.019           0.378  0.816        0.960        0.635                       0.994                   1.083
+4        3.663       165.374             4.380    0.627           6.190                0.455               0.909                    0.578           0.690  0.736        0.642        0.791                       0.984                   1.963
+
+Category profiles:
+         cat_bars  cat_coffee_and_tea  cat_fast_food  cat_pizza  cat_sandwiches  cat_breakfast_and_brunch  cat_burgers  cat_mexican  cat_italian  cat_seafood  cat_desserts  cat_chinese  cat_american_traditional  cat_american_new
+Cluster                                                                                                                                                                                                                             
+0           0.095               0.009          0.063      0.002           0.007                     0.007        0.001        0.003        0.006        0.080         0.011          1.0                     0.018             0.020
+1           0.138               0.018          0.054      0.582           0.182                     0.039        0.024        0.009        1.000        0.064         0.033          0.0                     0.054             0.052
+2           0.114               0.133          0.000      0.097           0.117                     0.063        0.026        0.078        0.000        0.028         0.060          0.0                     0.039             0.016
+3           0.026               0.122          0.991      0.024           0.235                     0.120        0.446        0.143        0.001        0.021         0.021          0.0                     0.112             0.059
+4           0.583               0.054          0.004      0.044           0.111                     0.191        0.122        0.049        0.006        0.128         0.040          0.0                     0.370             0.317

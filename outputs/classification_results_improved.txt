@@ -1,0 +1,24 @@
+IMPROVED CLASSIFICATION RESULTS
+
+Best parameters:
+{'classifier__C': 0.5, 'classifier__class_weight': None, 'classifier__solver': 'lbfgs'}
+
+Best cross-validation score:
+0.6555233373865869
+
+Test Accuracy:
+0.6576623765339719
+
+Confusion Matrix:
+[[4894 2235]
+ [2340 3895]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.68      0.69      0.68      7129
+           1       0.64      0.62      0.63      6235
+
+    accuracy                           0.66     13364
+   macro avg       0.66      0.66      0.66     13364
+weighted avg       0.66      0.66      0.66     13364

@@ -1,0 +1,41 @@
+REFINED CLUSTERING RESULTS
+
+Features used:
+['stars', 'log_review_count', 'category_count', 'RestaurantsDelivery', 'RestaurantsTakeOut', 'RestaurantsReservations', 'OutdoorSeating', 'HasTV', 'GoodForKids', 'BikeParking', 'BusinessAcceptsCreditCards', 'RestaurantsPriceRange2']
+
+K values tested:
+[2, 3, 4, 5, 6, 7, 8]
+
+Inertias:
+[705960.7298060947, 639473.7593632853, 585067.1579081027, 544604.0091038451, 501162.059567874, 459700.2554707859, 428329.5548521458]
+
+Silhouette scores:
+[0.16820895158463323, 0.18254294811529323, 0.16304838129000035, 0.19212335205375264, 0.17075566002742953, 0.17636455123221603, 0.15229007798403388]
+
+Best k: 5
+
+Cluster distribution:
+Cluster_refined
+0     8828
+1    33995
+2     1928
+3    13289
+4     8779
+
+Cluster profiles:
+                 stars  review_count  log_review_count  is_open  category_count  RestaurantsDelivery  RestaurantsTakeOut  RestaurantsReservations  OutdoorSeating  HasTV  GoodForKids  BikeParking  BusinessAcceptsCreditCards  RestaurantsPriceRange2
+Cluster_refined                                                                                                                                                                                                                                       
+0                3.253        52.353             3.386    0.780           4.339                0.688               0.918                    0.209           0.237  0.939        0.919        0.000                         1.0                   1.523
+1                3.487        35.649             3.058    0.735           4.145                0.743               0.919                    0.075           0.422  1.000        0.942        1.000                         1.0                   1.465
+2                3.931        72.180             3.330    0.666           3.942                0.304               0.887                    0.141           0.346  0.708        0.798        0.723                         0.0                   1.330
+3                3.703       175.036             4.488    0.635           5.655                0.459               0.907                    0.768           0.726  0.919        0.614        0.909                         1.0                   2.052
+4                3.781       103.167             3.875    0.518           5.005                0.511               0.966                    0.287           0.485  0.000        0.932        0.806                         1.0                   1.599
+
+Category profiles:
+                 cat_bars  cat_coffee_and_tea  cat_fast_food  cat_pizza  cat_sandwiches  cat_breakfast_and_brunch  cat_burgers  cat_mexican  cat_italian  cat_seafood  cat_desserts  cat_chinese  cat_american_traditional  cat_american_new
+Cluster_refined                                                                                                                                                                                                                             
+0                   0.170               0.097          0.154      0.124           0.122                     0.083        0.109        0.078        0.066        0.050         0.041        0.068                     0.127             0.062
+1                   0.137               0.121          0.123      0.113           0.127                     0.066        0.083        0.070        0.049        0.035         0.050        0.042                     0.077             0.036
+2                   0.175               0.063          0.019      0.069           0.099                     0.095        0.040        0.086        0.049        0.040         0.054        0.071                     0.082             0.053
+3                   0.484               0.044          0.010      0.098           0.090                     0.106        0.079        0.066        0.115        0.117         0.039        0.033                     0.232             0.233
+4                   0.159               0.117          0.086      0.081           0.180                     0.190        0.080        0.059        0.080        0.050         0.057        0.066                     0.133             0.129

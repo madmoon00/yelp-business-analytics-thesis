@@ -1,0 +1,54 @@
+1. Dataset preparation								         |
+2. Clean dataset creation								         |
+3. Descriptive statistics findings							         |
+4. Classification experiments								         |
+5. Clustering experiments								         |
+6. Final decisions for thesis								         |
+7. Figures to use in Word								         |
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+1. Dataset preparation
+Χρησιμοποιήθηκε το yelp_academic_dataset_business.json
+Κρατήθηκαν μόνο επιχειρήσεις σχετικές με εστίαση
+Δημιουργήθηκε το restaurant_businesses.csv
+____________________________________________________
+2. Clean dataset creation
+Εξήχθησαν βασικά attributes
+Καθαρίστηκαν WiFi, Alcohol
+Δημιουργήθηκε το high_rating
+Παρήχθη το restaurant_businesses_cleaned.csv
+____________________________________________________
+3. Descriptive statistics findings
+Μέση αξιολόγηση: 3.55
+Μέσο πλήθος κριτικών: 75.5
+Περίπου 69% των επιχειρήσεων είναι ανοιχτές
+Κυριότερες πόλεις: Philadelphia, Tampa, Indianapolis
+Σημαντικές κατηγορίες: bars, sandwiches, american traditional, pizza
+____________________________________________________
+4. Classification experiments
+Experiment 1: Baseline Logistic Regression
+Experiment 2: Improved Logistic Regression
+Experiment 3: Random Forest
+Καλύτερο classification model: Random Forest
+____________________________________________________
+5. Clustering experiments
+Experiment 1: K-Means με category flags → best k = 5
+Experiment 2: Refined K-Means χωρίς category flags → best k = 7
+Καλύτερο clustering αποτέλεσμα: refined clustering
+____________________________________________________
+6. Final decisions for thesis
+Κύριο dataset: restaurant_businesses_cleaned.csv
+Καλύτερο classification: Random Forest
+Τελικό clustering: refined clustering
+Συμπληρωματικό script: 10_final_comparison_and_interpretation.py
+____________________________________________________
+7. Figures to use in Word
+plot_stars_distribution.png
+plot_top_cities.png
+plot_top_categories.png
+plot_confusion_matrix_random_forest.png
+plot_model_comparison_table.png
+plot_feature_importance_rf.png
+plot_silhouette_scores_refined.png
+plot_clusters_pca_with_legend.png
